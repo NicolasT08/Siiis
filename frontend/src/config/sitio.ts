@@ -6,7 +6,10 @@ export const SITIO = {
   nombre: 'SIIIS',
   universidad: 'Universidad Pedagógica y Tecnológica de Colombia (UPTC)',
   direccion: 'Avenida Central del Norte 39-115, 150003 Tunja, Boyacá, Colombia',
-  telefono: { texto: '+57 313 842 6821', href: 'tel:+573138426821' },
+  telefonos: [
+    { texto: '+57 314 2713689', href: 'tel:+573142713689' },
+    { texto: '+57 310 2852189', href: 'tel:+573102852189' },
+  ],
   /** Correo para consultas y derechos sobre datos personales (/privacidad). */
   correoContacto: 'semillerosiiisup@gmail.com',
   /** Dominio que exige la inscripción (INSCRIPCION_DOMINIOS_CORREO del backend). */

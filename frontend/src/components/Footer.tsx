@@ -25,9 +25,16 @@ export default function Footer() {
             </li>
             <li>
               <Phone size={16} aria-hidden="true" />
-              <a href={SITIO.telefono.href} className="footer__link">
-                {SITIO.telefono.texto}
-              </a>
+              <span className="footer__phones">
+                {SITIO.telefonos.map((telefono, indice) => (
+                  <span key={telefono.href}>
+                    {indice > 0 && ' - '}
+                    <a href={telefono.href} className="footer__link">
+                      {telefono.texto}
+                    </a>
+                  </span>
+                ))}
+              </span>
             </li>
           </ul>
         </div>
